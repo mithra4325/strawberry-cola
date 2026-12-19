@@ -1,0 +1,38 @@
+{
+  "name": "strawberry-cola",
+  "displayName": "Strawberry Cola",
+  "description": "A dark, black and pink VS Code theme with carefully differentiated syntax highlighting.",
+  "version": "0.1.0",
+  "publisher": "mithra",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mithra/strawberry-cola.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "pink",
+    "black",
+    "strawberry",
+    "cola",
+    "java"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Strawberry Cola",
+        "uiTheme": "vs-dark",
+        "path": "./themes/strawberry-cola-color-theme.json"
+      }
+    ]
+  }
+}
